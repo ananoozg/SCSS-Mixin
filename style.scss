@@ -1,0 +1,94 @@
+$primary-color: #6c63ff;
+$text-color: #333;
+$background-color: #f2f2f2;
+$button-size: 16px;
+$theme: dark;
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin button-style($color, $size) {
+    background-color: $color;
+    font-size: $size;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #ffff;
+    width: 100%;
+
+    @if $theme == dark {
+        box-shadow: 0 4px 10px rgb(0,0,0,0.3);
+    }@else {
+        box-shadow: none;
+    }
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    @include flex-center;
+    font-family: 'inter', sans-serif;
+    background-color: $background-color;
+}
+
+.login {
+    margin-top: 200px;
+    background-color: #ffff;
+    padding: 35px;
+    width: 320px;
+    border-radius: 12px;
+
+    h2 {
+        text-align: center;
+        color: $primary-color;
+    }
+
+    p {
+        text-align: center;
+        color: $text-color;
+    }
+
+    .input-group {
+        margin-bottom: 5px;
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: $text-color;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+
+            &:focus {
+                border: 1px solid $primary-color;
+                outline: none;
+            }
+        }
+    }
+
+    button {
+        @include button-style($primary-color, $button-size);
+        transition: 0.3s;
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+
+    a {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        margin-top: 15px;
+        color: $primary-color;
+    }
+}

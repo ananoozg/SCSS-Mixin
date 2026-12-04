@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "inter", sans-serif;
+  background-color: #f2f2f2;
+}
+
+.login {
+  margin-top: 200px;
+  background-color: white;
+  padding: 35px;
+  width: 320px;
+  border-radius: 12px;
+}
+.login h2 {
+  text-align: center;
+  color: #6c63ff;
+}
+.login p {
+  text-align: center;
+  color: #333;
+}
+.login .input-group {
+  margin-bottom: 5px;
+}
+.login .input-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+.login .input-group input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.login .input-group input:focus {
+  border: 1px solid #6c63ff;
+  outline: none;
+}
+.login button {
+  background-color: #6c63ff;
+  font-size: 16px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+.login button:hover {
+  opacity: 0.8;
+}
+.login a {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 15px;
+  color: #6c63ff;
+}/*# sourceMappingURL=style.css.map */
